@@ -1,0 +1,10 @@
+joblib
+matplotlib
+numpy
+opencv-python-headless
+pandas
+scikit-learn
+scipy
+torch
+torchvision
+tqdm
